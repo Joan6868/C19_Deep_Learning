@@ -3,11 +3,15 @@
 .venv/
 venv/
 env/
+.venv_graphml/
+.venv*/
 
 # Python cache files
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
@@ -24,3 +28,11 @@ Thumbs.db
 
 # Temporary files
 *.log
+*.tmp
+
+# Download datasets
+**/data/cora/
+
+# Model checkpoints and training outputs
+*.pth
+*.ckpt
